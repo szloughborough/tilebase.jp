@@ -1,0 +1,21 @@
+{
+  "pageMetadataAndSchemaCompared": 51,
+  "unchangedProductDataAssetsAndBackend": true,
+  "changedSourceFiles": [
+    "src/components/InquiryForm.astro",
+    "src/components/MaterialStudio.astro",
+    "src/components/Products.astro",
+    "src/components/Sections.astro",
+    "src/layouts/Base.astro",
+    "src/pages/[...slug].astro",
+    "src/pages/blog/[...slug].astro",
+    "src/pages/blog/index.astro",
+    "src/pages/index.astro",
+    "src/scripts/inquiry.ts"
+  ],
+  "catalogHtmlBytes": 283879,
+  "catalogPreviousHtmlBytes": 412798,
+  "catalogImages": 162,
+  "catalogCards": 159,
+  "errors": []
+}

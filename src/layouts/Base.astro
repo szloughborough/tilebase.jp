@@ -3,9 +3,13 @@ import { navigation, site } from '../data/site';
 import '../styles/global.css';
 import '../styles/material-design.css';
 import Analytics from '../components/Analytics.astro';
+import CandidateSelection from '../components/CandidateSelection.astro';
+import '../styles/sample-room.css';
 interface Props { title:string; description:string; noindex?:boolean; article?:boolean; image?:string }
 const { title, description, noindex=false, article=false, image='/images/tb-f-046-gallery-1.webp' } = Astro.props;
 const pathname=Astro.url.pathname;
+const hideClosing=['/wholesale/samples/','/quote/','/contact/','/privacy/','/terms/','/cookie-policy/'].includes(pathname);
+const selectionEnabled=pathname==='/'||pathname.startsWith('/products/')||['/designs/','/wholesale/samples/','/quote/','/contact/'].includes(pathname);
 const canonical=new URL(pathname,site.origin).href;
 const preview=site.stage!=='production';
 const schema={ '@context':'https://schema.org','@graph':[
@@ -48,9 +52,9 @@ const schema={ '@context':'https://schema.org','@graph':[
       </div>
     </header>
     <main id="main"><slot /></main>
-    <section class="closing-cta">
+    {!hideClosing&&<section class="closing-cta">
       <div class="container cta-inner"><div><h2>サンプル・見積のご相談</h2><p>気になる品番や用途、希望数量をお知らせください。</p></div><div class="button-row"><a class="button" href="/wholesale/samples/">サンプル相談</a><a class="button button-outline" href="/quote/">法人見積</a></div></div>
-    </section>
+    </section>}
     <footer>
       <div class="container footer-grid">
         <div class="footer-brand"><a href="/" class="brand"><img src="/logo.svg" alt="tilebase.jp" width="290" height="58" /></a><p>壁用・床用タイルの法人向け製品案内</p><small>{site.company}</small><address class="company-address">{site.address}</address></div>
@@ -66,6 +70,7 @@ const schema={ '@context':'https://schema.org','@graph':[
       toggle?.addEventListener('click',()=>{const open=toggle.getAttribute('aria-expanded')!=='true';toggle.setAttribute('aria-expanded',String(open));nav?.classList.toggle('is-open',open);});
       document.addEventListener('keydown',event=>{if(event.key==='Escape'&&toggle?.getAttribute('aria-expanded')==='true'){toggle.setAttribute('aria-expanded','false');nav?.classList.remove('is-open');toggle.focus();}});
     </script>
+  {selectionEnabled&&<CandidateSelection />}
   <Analytics /></body>
 </html>
 

@@ -9,7 +9,7 @@ const options = [
 <section class="material-hero" aria-labelledby="home-title">
   <div class="container material-stage">
     <div class="material-intro">
-      <p class="material-kicker">法人向け製品カタログ</p>
+
       <h1 id="home-title">タイルシールと<br />フロアタイル</h1>
       <p class="material-lead">壁用・床用のデザイン、寸法、梱包仕様をご案内します。卸売・OEM・PBのご相談も承ります。</p>
       <div class="button-row material-actions">
@@ -22,7 +22,7 @@ const options = [
       <div class="material-panels">
         {options.map((item,i)=><figure class="material-panel" id={`material-panel-${i}`} aria-labelledby={`material-tab-${i}`} hidden={i!==0}>
           <img src={item.product.gallery[1] ?? item.product.scene} alt={`${item.title}（${item.id}）の使用イメージ`} width="1200" height="1200" loading={i===0?'eager':'lazy'} fetchpriority={i===0?'high':'auto'} />
-          <figcaption class="material-caption">
+          <figcaption class="material-caption"><img class="material-caption-swatch" src={item.product.image} alt={`${item.id}のデザイン見本`} width="90" height="90" />
             <div><span>{item.id}</span><strong>{item.title}</strong><small>使用イメージ</small></div>
             <a href={`/wholesale/samples/?model=${item.id}`} aria-label={`${item.id}のサンプルを相談`}>この品番のサンプル相談 <span aria-hidden="true">→</span></a>
           </figcaption>

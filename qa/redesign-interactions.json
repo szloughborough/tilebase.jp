@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-05T11:35:49.059Z",
+  "searchCount": 1,
+  "dialogClosed": true,
+  "limitMessage": "候補は3点までです。比較後に候補を入れ替えてください。",
+  "compareColumns": 4,
+  "sampleModels": [
+    "TB-F-046",
+    "TB-W-003",
+    "TB-F-039"
+  ],
+  "category": "both",
+  "submittedModels": [
+    "TB-F-046",
+    "TB-W-003",
+    "TB-F-039"
+  ],
+  "confirmation": "ご相談を受け付けました。受付番号：LOCAL-TEST-NOT-SAVED",
+  "clearedAfterSuccess": 0,
+  "legacySingleModel": "TB-W-001",
+  "addedModelCategory": "both",
+  "removedRemaining": [
+    "TB-F-046"
+  ],
+  "productEmpty": true,
+  "resetProducts": 24,
+  "moreProducts": 48,
+  "sourcingArticles": 9,
+  "journalEmpty": true,
+  "allArticles": 20,
+  "menuOpen": "true",
+  "menuClosed": "false",
+  "tabSelected": "true",
+  "pageErrors": [],
+  "requestsToMockApi": 1,
+  "note": "Local built production frontend, mocked Turnstile script and mocked local API only; no production CAPTCHA, database writes or notifications."
+}

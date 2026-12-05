@@ -3,6 +3,7 @@ import { articleVisuals } from '../data/editorial-images';
 import { articles } from '../data/articles';
 import Base from '../layouts/Base.astro';
 import MaterialStudio from '../components/MaterialStudio.astro';
+import Products from '../components/Products.astro';
 const categories = [
   {href:'/products/wall-tiles/', title:'壁用タイルシール', image:'/images/tb-w-003-main.webp', alt:'装飾柄の壁用タイルシール TB-W-003', spec:'PET＋PUの参考仕様あり', detail:'柄・寸法・対応下地を品番ごとに確認できます。'},
   {href:'/products/floor-tiles/', title:'粘着式フロアタイル', image:'/images/tb-f-046-main.webp', alt:'石目調フロアタイル TB-F-046', spec:'基本寸法：20 × 20 cm／30 × 30 cm', detail:'木目や石目などの柄と、セット・箱の入数を確認できます。'},
@@ -25,6 +26,7 @@ const purchase = [
       </a>)}
     </div>
   </section>
+  <section class="container sample-featured"><div class="section-heading"><h2>候補を並べて、見比べる。</h2><a class="text-link" href="/designs/">デザイン・品番一覧</a></div><Products ids={['TB-W-003','TB-W-005','TB-F-046','TB-F-039']} /></section>
   <section class="procurement-index" aria-labelledby="buying-info"><div class="container procurement-inner">
     <div class="procurement-intro"><h2 id="buying-info">法人のお客様へ</h2><p>品番が未定の場合は、用途と希望数量からご相談いただけます。</p><a class="text-link" href="/quote/">法人見積の相談</a><nav class="procurement-audiences" aria-label="業態別のご案内"><a href="/solutions/ecommerce-sellers/">EC事業者</a><a href="/solutions/distributors/">商社・卸売</a><a href="/solutions/private-label-brands/">PBブランド</a></nav></div>
     <ul class="procurement-links">{purchase.map(([href,title,copy])=><li><a href={href}><div><h3>{title}</h3><p>{copy}</p></div><span aria-hidden="true">→</span></a></li>)}</ul>

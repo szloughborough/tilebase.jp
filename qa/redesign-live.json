@@ -1,0 +1,295 @@
+{
+  "checkedAt": "2026-12-05T11:46:48.718Z",
+  "pages": [
+    {
+      "url": "https://tilebase.jp/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/products/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/products/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/products/wall-tiles/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/products/wall-tiles/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/products/floor-tiles/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/products/floor-tiles/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/products/wall-tiles/kitchen/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/products/wall-tiles/kitchen/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/products/floor-tiles/peel-and-stick/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/products/floor-tiles/peel-and-stick/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/designs/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/designs/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/oem/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/oem/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/oem/private-label/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/oem/private-label/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/oem/japanese-packaging/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/oem/japanese-packaging/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/wholesale/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/wholesale/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/wholesale/samples/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/wholesale/samples/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/wholesale/moq/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/wholesale/moq/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/wholesale/lead-time/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/wholesale/lead-time/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/specifications/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/specifications/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/quality-control/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/quality-control/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/manufacturing/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/manufacturing/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/solutions/ecommerce-sellers/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/solutions/ecommerce-sellers/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/solutions/distributors/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/solutions/distributors/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/solutions/private-label-brands/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/solutions/private-label-brands/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/resources/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/resources/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/company/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/company/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/contact/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/contact/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/quote/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/quote/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/products/floor-tiles/wood-look/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/products/floor-tiles/wood-look/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/products/floor-tiles/stone-look/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/products/floor-tiles/stone-look/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/product-selection/what-is-floor-tile/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/product-selection/what-is-floor-tile/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/product-selection/what-is-tile-sticker/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/product-selection/what-is-tile-sticker/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/installation-comparison/lay-only-vs-peel-and-stick/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/installation-comparison/lay-only-vs-peel-and-stick/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/technical/floor-tile-peeling-causes/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/technical/floor-tile-peeling-causes/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/sourcing-oem/how-to-evaluate-floor-tile-suppliers/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/sourcing-oem/how-to-evaluate-floor-tile-suppliers/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/sourcing-oem/floor-tile-oem-process/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/sourcing-oem/floor-tile-oem-process/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/sourcing-oem/tile-sticker-oem-checklist/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/sourcing-oem/tile-sticker-oem-checklist/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/sourcing-oem/import-purchasing-checklist/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/sourcing-oem/import-purchasing-checklist/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/product-selection/floor-tile-20-vs-30/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/product-selection/floor-tile-20-vs-30/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/sourcing-oem/ai-cmyk-artwork-guide/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/sourcing-oem/ai-cmyk-artwork-guide/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/sourcing-oem/tile-sample-evaluation/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/sourcing-oem/tile-sample-evaluation/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/installation-comparison/how-to-install-tile-stickers/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/installation-comparison/how-to-install-tile-stickers/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/technical/how-to-remove-tile-stickers/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/technical/how-to-remove-tile-stickers/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/technical/tile-sticker-water-heat-conditions/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/technical/tile-sticker-water-heat-conditions/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/installation-comparison/floor-tile-vs-cushion-floor/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/installation-comparison/floor-tile-vs-cushion-floor/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/sourcing-oem/tile-rfq-comparison-guide/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/sourcing-oem/tile-rfq-comparison-guide/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/sourcing-oem/floor-tile-sku-assortment-planning/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/sourcing-oem/floor-tile-sku-assortment-planning/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/sourcing-oem/pb-tile-repeat-order-version-control/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/sourcing-oem/pb-tile-repeat-order-version-control/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/installation-comparison/floor-tile-vs-p-tile/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/installation-comparison/floor-tile-vs-p-tile/",
+      "noindex": false
+    },
+    {
+      "url": "https://tilebase.jp/blog/product-selection/office-floor-tile-checklist/",
+      "status": 200,
+      "canonical": "https://tilebase.jp/blog/product-selection/office-floor-tile-checklist/",
+      "noindex": false
+    }
+  ],
+  "robots": "User-agent: *\nAllow: /\nDisallow: /api/\nSitemap: https://tilebase.jp/sitemap.xml\n",
+  "previewNoindex": true,
+  "selection": [
+    "TB-F-046"
+  ],
+  "turnstileFrames": 0,
+  "browserErrors": [],
+  "noSubmission": true
+}

@@ -1,4 +1,15 @@
-# Deployment status — 2026-11-22
+# Deployment status — 2026-12-05
+
+## Material sample room redesign release
+
+- Source commit: c5e1d43c68b972aabfd27e75802a67716b4abc6c, pushed to GitHub main.
+- Cloudflare Pages production deployment: https://dfa45ebb.tilebase.pages.dev ; official site https://tilebase.jp .
+- All 47 sitemap URLs returned HTTP 200 with matching canonicals and no noindex. Official robots allows crawling; pages.dev remains noindex.
+- Live browser verified candidate SKU TB-F-046 carrying into the sample form; no JavaScript page errors recorded. No real inquiry was submitted. Turnstile iframe loading was not confirmed in the automated browser; this release does not claim a renewed CAPTCHA/database/email end-to-end acceptance.
+- Build: 51 pages, Astro check clean, 23 tests passed, static references and production readiness passed. See docs/material-sample-room-release-2026-12-05.md for scope and limits.
+- Prior production deployment 0de9c5be-ea76-4d53-a013-43c7ed5b5327 remains the rollback reference. No backend, database migration, secrets or retention changes.
+
+## Previous inquiry acceptance — 2026-11-22
 
 The release enables actual inquiry reception on https://tilebase.jp. GitHub main is the source; Cloudflare Pages publication is manual via Wrangler.
 
